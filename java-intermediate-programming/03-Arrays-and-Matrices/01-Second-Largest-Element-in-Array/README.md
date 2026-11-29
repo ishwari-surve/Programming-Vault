@@ -1,4 +1,4 @@
-# Program 016 – Find Second Largest Element in an Array
+# Program 01 – Find Second Largest Element in an Array
 
 ## Description
 This Java program finds the second largest distinct element in an integer array without using sorting. It uses a single traversal to identify the largest and second largest elements efficiently.
