@@ -37,7 +37,7 @@ This Java program finds the missing number from an array containing distinct int
 ```text
 03-Missing-Number-in-Array/
 │
-├── program018.java
+├── program03.java
 └── README.md
 ```
 
@@ -45,12 +45,12 @@ This Java program finds the missing number from an array containing distinct int
 
 Compile:
 ```bash
-javac program018.java
+javac program03.java
 ```
 
 Execute:
 ```bash
-java program018
+java program03
 ```
 
 ## Author
