@@ -1,7 +1,7 @@
 /*
 ===============================================================================
 Program Name    : Find Second Largest Element in an Array
-Program Number  : 01
+Program Number  : 01 
 Description     : This program finds the second largest distinct element
                   in an array without using sorting.
 
