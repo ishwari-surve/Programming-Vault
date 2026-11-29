@@ -35,7 +35,7 @@ This Java program finds the second largest distinct element in an integer array 
 ```text
 01-Second-Largest-Element-in-Array/
 │
-├── program016.java
+├── program01.java
 └── README.md
 ```
 
@@ -43,7 +43,7 @@ This Java program finds the second largest distinct element in an integer array 
 
 Compile:
 ```bash
-javac program016.java
+javac program01.java
 ```
 
 Execute:
