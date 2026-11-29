@@ -27,11 +27,11 @@ Each program demonstrates practical string-handling techniques commonly used in 
 
 | Folder No. | Program No. | Program Name |
 |---|---|---|
-| 01 | 011 | Anagram String Check |
-| 02 | 012 | Find Duplicate Characters in a String |
-| 03 | 013 | First Non-Repeating Character in a String |
-| 04 | 014 | Character Frequency in a String |
-| 05 | 015 | Reverse Each Word in a Sentence |
+| 01 | 01 | Anagram String Check |
+| 02 | 02 | Find Duplicate Characters in a String |
+| 03 | 03 | First Non-Repeating Character in a String |
+| 04 | 04 | Character Frequency in a String |
+| 05 | 05 | Reverse Each Word in a Sentence |
 
 ## Folder Structure
 
