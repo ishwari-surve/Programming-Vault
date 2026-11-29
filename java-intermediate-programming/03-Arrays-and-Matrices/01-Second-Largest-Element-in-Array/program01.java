@@ -1,4 +1,3 @@
-
 /*
 ===============================================================================
 Program Name    : Find Second Largest Element in an Array
