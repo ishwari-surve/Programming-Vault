@@ -24,7 +24,7 @@ This Java program removes duplicate elements from an integer array using LinkedH
 ```text
 02-Remove-Duplicate-Elements-from-Array/
 │
-├── program017.java
+├── program02.java
 └── README.md
 ```
 
@@ -32,12 +32,12 @@ This Java program removes duplicate elements from an integer array using LinkedH
 
 Compile:
 ```bash
-javac program017.java
+javac program02.java
 ```
 
 Execute:
 ```bash
-java program017
+java program02
 ```
 
 ## Author
