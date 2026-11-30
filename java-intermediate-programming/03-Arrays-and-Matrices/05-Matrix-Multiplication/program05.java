@@ -13,7 +13,7 @@ Author          : Ishwari Vijaykumar Surve
 
 import java.util.Scanner;
 
-class program020
+class program05
 {
     public static void main(String A[])
     {
