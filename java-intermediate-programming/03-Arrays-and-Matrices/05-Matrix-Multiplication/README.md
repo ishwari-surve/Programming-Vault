@@ -37,7 +37,7 @@ This Java program performs multiplication of two matrices using two-dimensional 
 ```text
 05-Matrix-Multiplication/
 │
-├── program020.java
+├── program05.java
 └── README.md
 ```
 
