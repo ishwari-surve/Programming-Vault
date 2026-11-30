@@ -14,7 +14,7 @@ Author          : Ishwari Vijaykumar Surve
 
 import java.util.Scanner;
 
-class program018
+class program03
 {
     public static void main(String A[])
     {
