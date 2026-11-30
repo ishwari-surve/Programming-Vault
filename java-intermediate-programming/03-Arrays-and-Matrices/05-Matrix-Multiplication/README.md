@@ -45,12 +45,12 @@ This Java program performs multiplication of two matrices using two-dimensional 
 
 Compile:
 ```bash
-javac program020.java
+javac program05.java
 ```
 
 Execute:
 ```bash
-java program020
+java program05
 ```
 
 ## Author
