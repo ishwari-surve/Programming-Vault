@@ -39,11 +39,11 @@ Each program demonstrates practical problem-solving approaches and efficient alg
 03-Arrays-and-Matrices/
 │
 ├── 01-Second-Largest-Element-in-Array/
-│   ├── program016.java
+│   ├── program01.java
 │   └── README.md
 │
 ├── 02-Remove-Duplicate-Elements-from-Array/
-│   ├── program017.java
+│   ├── program02.java
 │   └── README.md
 │
 ├── 03-Missing-Number-in-Array/
