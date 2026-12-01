@@ -70,7 +70,7 @@ class BankAccount
     }
 }
 
-class program021
+class program01
 {
     public static void main(String A[])
     {
