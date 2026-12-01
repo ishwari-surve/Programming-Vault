@@ -39,7 +39,7 @@ This Java program demonstrates multiple catch blocks to handle different types o
 
 Compile:
 ```bash
-javac program022.java
+javac program02.java
 ```
 
 Execute:
