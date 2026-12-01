@@ -31,7 +31,7 @@ This Java program demonstrates multiple catch blocks to handle different types o
 ```text
 02-Multiple-Catch-Blocks/
 │
-├── program022.java
+├── program02.java
 └── README.md
 ```
 
