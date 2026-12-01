@@ -37,7 +37,7 @@ The exception is thrown when a user attempts to withdraw an amount greater than 
 ```text
 01-Custom-Exception-Insufficient-Balance/
 │
-├── program021.java
+├── program01.java
 └── README.md
 ```
 
