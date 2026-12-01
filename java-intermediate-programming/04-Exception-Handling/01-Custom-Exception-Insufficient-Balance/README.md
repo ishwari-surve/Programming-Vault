@@ -45,7 +45,7 @@ The exception is thrown when a user attempts to withdraw an amount greater than 
 
 Compile:
 ```bash
-javac program021.java
+javac program01.java
 ```
 
 Execute:
