@@ -47,15 +47,15 @@ Each program demonstrates practical problem-solving approaches and efficient alg
 │   └── README.md
 │
 ├── 03-Missing-Number-in-Array/
-│   ├── program018.java
+│   ├── program03.java
 │   └── README.md
 │
 ├── 04-Array-Rotation-by-K-Positions/
-│   ├── program019.java
+│   ├── program04.java
 │   └── README.md
 │
 └── 05-Matrix-Multiplication/
-    ├── program020.java
+    ├── program05.java
     └── README.md
 ```
 
