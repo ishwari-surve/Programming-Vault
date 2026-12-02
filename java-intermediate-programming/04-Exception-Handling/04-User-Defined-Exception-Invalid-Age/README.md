@@ -43,7 +43,7 @@ This Java program demonstrates user-defined exception handling by creating a cus
 
 Compile:
 ```bash
-javac program024.java
+javac program04.java
 ```
 
 Execute:
