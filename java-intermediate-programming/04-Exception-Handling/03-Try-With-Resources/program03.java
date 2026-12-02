@@ -17,7 +17,7 @@ import java.io.FileReader;
 import java.io.IOException;
 import java.util.Scanner;
 
-class program023
+class program03
 {
     public static void main(String A[])
     {
