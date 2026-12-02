@@ -38,7 +38,7 @@ Each program covers practical exception-handling scenarios to develop reliable a
 04-Exception-Handling/
 │
 ├── 01-Custom-Exception-Insufficient-Balance/
-│   ├── program021.java
+│   ├── program01.java
 │   └── README.md
 │
 ├── 02-Multiple-Catch-Blocks/
