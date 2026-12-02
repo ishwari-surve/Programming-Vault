@@ -29,7 +29,7 @@ Each program covers practical exception-handling scenarios to develop reliable a
 |---|---|---|
 | 01 | 01 | Custom Exception for Insufficient Bank Balance |
 | 02 | 02 | Multiple Catch Blocks Demonstration |
-| 03 | 023 | Try-with-Resources Demonstration |
+| 03 | 03 | Try-with-Resources Demonstration |
 | 04 | 024 | User-Defined Exception for Invalid Age |
 
 ## Folder Structure
