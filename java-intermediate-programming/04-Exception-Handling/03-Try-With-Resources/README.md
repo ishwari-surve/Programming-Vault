@@ -25,7 +25,7 @@ This Java program demonstrates the try-with-resources feature for automatic reso
 ```text
 03-Try-With-Resources/
 │
-├── program023.java
+├── program03.java
 └── README.md
 ```
 
