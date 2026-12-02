@@ -33,12 +33,12 @@ This Java program demonstrates the try-with-resources feature for automatic reso
 
 Compile:
 ```bash
-javac program023.java
+javac program03.java
 ```
 
 Execute:
 ```bash
-java program023
+java program03
 ```
 
 ## Output File
