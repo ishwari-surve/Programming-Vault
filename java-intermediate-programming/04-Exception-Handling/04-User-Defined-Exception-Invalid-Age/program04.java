@@ -42,7 +42,7 @@ class AgeValidator
     }
 }
 
-class program024
+class program04
 {
     public static void main(String A[])
     {
