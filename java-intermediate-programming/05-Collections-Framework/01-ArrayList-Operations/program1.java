@@ -23,3 +23,13 @@ class program025
         Scanner sobj = new Scanner(System.in);
 
         ArrayList<Integer> alist = new ArrayList<>();
+
+       System.out.print("Enter number of elements: ");
+        int size = sobj.nextInt();
+
+        System.out.println("Enter array elements:");
+
+        for(int i = 0; i < size; i++)
+        {
+            alist.add(sobj.nextInt());
+        }
