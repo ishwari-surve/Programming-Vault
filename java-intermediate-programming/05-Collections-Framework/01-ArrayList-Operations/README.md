@@ -41,7 +41,7 @@ This Java program demonstrates the Java Collections Framework using ArrayList. I
 
 Compile:
 ```bash
-javac program025.java
+javac program01.java
 ```
 
 Execute:
