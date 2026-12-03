@@ -33,3 +33,13 @@ class program025
         {
             alist.add(sobj.nextInt());
         }
+
+        System.out.println("\nOriginal ArrayList: " + alist);
+
+        // Adding an element
+        System.out.print("\nEnter element to add: ");
+        int element = sobj.nextInt();
+
+        alist.add(element);
+
+        System.out.println("After Addition: " + alist);
