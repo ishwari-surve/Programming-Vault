@@ -33,7 +33,7 @@ This Java program demonstrates the Java Collections Framework using ArrayList. I
 ```text
 01-ArrayList-Operations/
 │
-├── program025.java
+├── program01.java
 └── README.md
 ```
 
