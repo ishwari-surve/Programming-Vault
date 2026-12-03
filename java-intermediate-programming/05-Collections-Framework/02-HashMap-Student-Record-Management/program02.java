@@ -14,3 +14,25 @@ Author          : Ishwari Vijaykumar Surve
 import java.util.HashMap;
 import java.util.Map;
 import java.util.Scanner;
+
+class program02
+{
+    public static void main(String A[])
+    {
+        Scanner sobj = new Scanner(System.in);
+
+        HashMap<Integer, String> hobj = new HashMap<>();
+
+        System.out.print("Enter number of students: ");
+        int size = sobj.nextInt();
+
+        sobj.nextLine();
+
+        for(int i = 0; i < size; i++)
+        {
+            System.out.println("\nEnter Student " + (i + 1) + " Details:");
+
+            System.out.print("Enter Student ID: ");
+            int id = sobj.nextInt();
+
+            sobj.nextLine();
