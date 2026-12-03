@@ -10,3 +10,7 @@ Language        : Java
 Author          : Ishwari Vijaykumar Surve
 ===============================================================================
 */
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Scanner;
