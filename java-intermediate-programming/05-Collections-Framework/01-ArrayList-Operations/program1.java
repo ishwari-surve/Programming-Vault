@@ -89,3 +89,22 @@ class program025
             System.out.println("Invalid index.");
         }
 
+         // Sorting the ArrayList
+        Collections.sort(alist);
+
+        System.out.println("\nSorted ArrayList: " + alist);
+
+        // Displaying elements using enhanced for loop
+        System.out.println("\nArrayList Elements:");
+
+        for(int num : alist)
+        {
+            System.out.println(num);
+        }
+
+        System.out.println("\nTotal Elements: " + alist.size());
+
+        sobj.close();
+    }
+}
+
