@@ -1,8 +1,7 @@
-
 /*
 ===============================================================================
 Program Name    : ArrayList Operations
-Program Number  : 025
+Program Number  : 01
 Description     : This program demonstrates various ArrayList operations
                   including insertion, retrieval, updating, deletion,
                   searching, and iteration.
@@ -16,7 +15,7 @@ import java.util.ArrayList;
 import java.util.Scanner;
 import java.util.Collections;
 
-class program025
+class program01
 {
     public static void main(String A[])
     {
