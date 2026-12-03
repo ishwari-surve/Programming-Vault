@@ -8,7 +8,7 @@ This Java program demonstrates the Java Collections Framework using ArrayList. I
 - ArrayList
 - List Interface
 - Generics
-- add() Method
+- add() Method 
 - get() Method
 - set() Method
 - remove() Method
