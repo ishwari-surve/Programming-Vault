@@ -42,3 +42,23 @@ class program02
 
             hobj.put(id, name);
         }
+        System.out.println("\n========== STUDENT RECORDS ==========");
+
+        for(Map.Entry<Integer, String> entry : hobj.entrySet())
+        {
+            System.out.println("ID: " + entry.getKey()
+                               + " | Name: " + entry.getValue());
+        }
+
+        // Searching a student
+        System.out.print("\nEnter Student ID to search: ");
+        int searchId = sobj.nextInt();
+
+        if(hobj.containsKey(searchId))
+        {
+            System.out.println("Student Found: " + hobj.get(searchId));
+        }
+        else
+        {
+            System.out.println("Student Record Not Found.");
+        }
