@@ -46,7 +46,7 @@ javac program01.java
 
 Execute:
 ```bash
-java program025
+java program01
 ```
 
 ## Author
