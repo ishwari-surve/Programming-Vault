@@ -75,3 +75,17 @@ class program025
             System.out.println("Element not found.");
         }
 
+        // Removing an element
+        System.out.print("\nEnter index to remove: ");
+        int removeIndex = sobj.nextInt();
+
+        if(removeIndex >= 0 && removeIndex < alist.size())
+        {
+            alist.remove(removeIndex);
+            System.out.println("After Removal: " + alist);
+        }
+        else
+        {
+            System.out.println("Invalid index.");
+        }
+
