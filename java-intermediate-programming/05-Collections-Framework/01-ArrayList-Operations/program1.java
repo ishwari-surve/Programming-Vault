@@ -62,3 +62,16 @@ class program025
             System.out.println("Invalid index.");
         }
 
+        // Searching an element
+        System.out.print("\nEnter element to search: ");
+        int search = sobj.nextInt();
+
+        if(alist.contains(search))
+        {
+            System.out.println("Element found at index: " + alist.indexOf(search));
+        }
+        else
+        {
+            System.out.println("Element not found.");
+        }
+
