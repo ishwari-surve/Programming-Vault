@@ -43,3 +43,22 @@ class program025
         alist.add(element);
 
         System.out.println("After Addition: " + alist);
+
+        // Updating an element
+        System.out.print("\nEnter index to update: ");
+        int index = sobj.nextInt();
+
+        if(index >= 0 && index < alist.size())
+        {
+            System.out.print("Enter new value: ");
+            int newValue = sobj.nextInt();
+
+            alist.set(index, newValue);
+
+            System.out.println("After Updating: " + alist);
+        }
+        else
+        {
+            System.out.println("Invalid index.");
+        }
+
