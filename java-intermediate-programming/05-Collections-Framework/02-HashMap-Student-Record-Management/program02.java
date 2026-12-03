@@ -36,3 +36,9 @@ class program02
             int id = sobj.nextInt();
 
             sobj.nextLine();
+
+            System.out.print("Enter Student Name: ");
+            String name = sobj.nextLine();
+
+            hobj.put(id, name);
+        }
