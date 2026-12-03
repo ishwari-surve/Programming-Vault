@@ -85,3 +85,9 @@ class program02
             System.out.println("ID: " + entry.getKey()
                                + " | Name: " + entry.getValue());
         }
+
+        System.out.println("\nTotal Students: " + hobj.size());
+
+        sobj.close();
+    }
+}
