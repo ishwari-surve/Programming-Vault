@@ -62,3 +62,18 @@ class program02
         {
             System.out.println("Student Record Not Found.");
         }
+
+        // Removing a student record
+        System.out.print("\nEnter Student ID to remove: ");
+        int removeId = sobj.nextInt();
+
+        if(hobj.containsKey(removeId))
+        {
+            hobj.remove(removeId);
+
+            System.out.println("Student Record Deleted Successfully.");
+        }
+        else
+        {
+            System.out.println("Student Record Not Found.");
+        }
