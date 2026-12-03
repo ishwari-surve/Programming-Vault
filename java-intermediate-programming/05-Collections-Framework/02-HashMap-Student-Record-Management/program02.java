@@ -77,3 +77,11 @@ class program02
         {
             System.out.println("Student Record Not Found.");
         }
+      
+        System.out.println("\n========== UPDATED STUDENT RECORDS ==========");
+
+        for(Map.Entry<Integer, String> entry : hobj.entrySet())
+        {
+            System.out.println("ID: " + entry.getKey()
+                               + " | Name: " + entry.getValue());
+        }
