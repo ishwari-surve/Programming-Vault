@@ -32,7 +32,7 @@ This Java program demonstrates student record management using HashMap from the 
 ```text
 02-HashMap-Student-Record-Management/
 │
-├── program026.java
+├── program02.java
 └── README.md
 ```
 
