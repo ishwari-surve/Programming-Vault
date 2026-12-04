@@ -62,3 +62,12 @@ class program03
        System.out.print("\nEnter element to remove: ");
         int remove = sobj.nextInt();
 
+      if(hobj.remove(remove))
+        {
+            System.out.println("Element removed successfully.");
+        }
+        else
+        {
+            System.out.println("Element not found.");
+        }
+
