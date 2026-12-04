@@ -13,7 +13,7 @@ Author          : Ishwari Vijaykumar Surve
 import java.util.HashSet;
 import java.util.Scanner;
 
-class program027
+class program03
 {
     public static void main(String A[])
     {
