@@ -11,7 +11,7 @@ Each program covers practical exception-handling scenarios to develop reliable a
 - Multiple Catch Blocks
 - finally Block
 - throw Keyword
-- throws Keyword
+- throws Keyword 
 - Checked Exceptions
 - Unchecked Exceptions
 - Built-in Exceptions
