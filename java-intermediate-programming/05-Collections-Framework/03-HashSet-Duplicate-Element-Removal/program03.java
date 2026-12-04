@@ -14,3 +14,14 @@ import java.util.HashSet;
 import java.util.Scanner;
 
 class program027
+{
+    public static void main(String A[])
+    {
+        Scanner sobj = new Scanner(System.in);
+
+        HashSet<Integer> hobj = new HashSet<>();
+
+        System.out.print("Enter number of elements: ");
+        int size = sobj.nextInt();
+
+        System.out.println("Enter array elements:");
