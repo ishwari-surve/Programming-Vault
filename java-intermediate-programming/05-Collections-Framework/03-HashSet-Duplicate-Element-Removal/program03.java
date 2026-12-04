@@ -25,3 +25,25 @@ class program027
         int size = sobj.nextInt();
 
         System.out.println("Enter array elements:");
+
+        for(int i = 0; i < size; i++)
+        {
+            int num = sobj.nextInt();
+
+            if(hobj.add(num))
+            {
+                System.out.println(num + " inserted successfully.");
+            }
+            else
+            {
+                System.out.println(num + " is a duplicate element.");
+            }
+        }
+
+       System.out.println("\n========== UNIQUE ELEMENTS ==========");
+
+        for(int num : hobj)
+        {
+            System.out.println(num);
+        }
+
