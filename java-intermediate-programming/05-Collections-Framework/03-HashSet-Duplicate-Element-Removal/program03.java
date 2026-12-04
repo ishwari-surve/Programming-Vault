@@ -47,3 +47,15 @@ class program03
             System.out.println(num);
         }
 
+        System.out.print("\nEnter element to search: ");
+        int search = sobj.nextInt();
+
+        if(hobj.contains(search))
+        {
+            System.out.println("Element found in HashSet.");
+        }
+        else
+        {
+            System.out.println("Element not found.");
+        }
+
