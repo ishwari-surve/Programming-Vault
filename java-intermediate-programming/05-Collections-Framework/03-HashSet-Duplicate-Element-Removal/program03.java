@@ -59,3 +59,6 @@ class program03
             System.out.println("Element not found.");
         }
 
+       System.out.print("\nEnter element to remove: ");
+        int remove = sobj.nextInt();
+
