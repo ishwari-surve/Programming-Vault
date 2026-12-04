@@ -40,7 +40,7 @@ This Java program demonstrates student record management using HashMap from the 
 
 Compile:
 ```bash
-javac program026.java
+javac program02.java
 ```
 
 Execute:
