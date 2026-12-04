@@ -1,7 +1,7 @@
 /*
 ===============================================================================
 Program Name    : HashSet to Remove Duplicate Elements
-Program Number  : 027
+Program Number  : 03
 Description     : This program demonstrates HashSet operations and removes
                   duplicate elements from a collection of integers.
 
