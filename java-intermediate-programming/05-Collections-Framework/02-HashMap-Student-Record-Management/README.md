@@ -29,7 +29,7 @@ This Java program demonstrates student record management using HashMap from the 
 - Displays the total number of students.
 
 ## Program Structure
-```text
+```text 
 02-HashMap-Student-Record-Management/
 │
 ├── program02.java
