@@ -78,3 +78,8 @@ class program03
             System.out.println(num);
         }
 
+      System.out.println("\nTotal Unique Elements: " + hobj.size());
+
+        sobj.close();
+    }
+}
