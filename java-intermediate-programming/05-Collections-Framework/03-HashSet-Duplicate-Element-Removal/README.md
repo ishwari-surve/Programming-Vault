@@ -35,7 +35,7 @@ This Java program demonstrates the use of HashSet from the Java Collections Fram
 ```text
 03-HashSet-Duplicate-Element-Removal/
 │
-├── program027.java
+├── program03.java
 └── README.md
 ```
 
