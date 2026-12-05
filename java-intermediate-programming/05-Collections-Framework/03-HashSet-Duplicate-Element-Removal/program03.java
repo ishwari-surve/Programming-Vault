@@ -71,3 +71,10 @@ class program03
             System.out.println("Element not found.");
         }
 
+       System.out.println("\n========== UPDATED HASHSET ==========");
+
+        for(int num : hobj)
+        {
+            System.out.println(num);
+        }
+
