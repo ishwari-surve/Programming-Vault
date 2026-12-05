@@ -1,4 +1,4 @@
-# Program 03 – HashSet to Remove Duplicate Elements
+ # Program 03 – HashSet to Remove Duplicate Elements
 
 ## Description
 This Java program demonstrates the use of HashSet from the Java Collections Framework. It stores unique integer elements, automatically eliminates duplicates, and performs operations such as insertion, searching, deletion, and iteration.
