@@ -1,1 +1,11 @@
+/*
+===============================================================================
+Program Name    : Sort Employees using Comparator
+Program Number  : 028
+Description     : This program demonstrates sorting employee objects
+                  based on salary using the Comparator interface.
 
+Language        : Java
+Author          : Ishwari Vijaykumar Surve
+===============================================================================
+*/
