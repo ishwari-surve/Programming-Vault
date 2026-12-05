@@ -41,3 +41,4 @@ class SalaryComparator implements Comparator<Employee>
         return Double.compare(e2.salary, e1.salary);
     }
 }
+class program028
