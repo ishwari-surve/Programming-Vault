@@ -19,3 +19,17 @@ class Employee
     int employeeId;
     String employeeName;
     double salary;
+
+    Employee(int employeeId, String employeeName, double salary)
+    {
+        this.employeeId = employeeId;
+        this.employeeName = employeeName;
+        this.salary = salary;
+    }
+    void Display()
+    {
+        System.out.println("ID: " + employeeId
+                           + " | Name: " + employeeName
+                           + " | Salary: " + salary);
+    }
+}
