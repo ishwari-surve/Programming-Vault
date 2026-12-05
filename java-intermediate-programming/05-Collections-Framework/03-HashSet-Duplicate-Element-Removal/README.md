@@ -43,7 +43,7 @@ This Java program demonstrates the use of HashSet from the Java Collections Fram
 
 Compile:
 ```bash
-javac program027.java
+javac program03.java
 ```
 
 Execute:
