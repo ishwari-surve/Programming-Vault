@@ -41,7 +41,7 @@ class SalaryComparator implements Comparator<Employee>
         return Double.compare(e2.salary, e1.salary);
     }
 }
-class program028
+class program04
 {
     public static void main(String A[])
     {
