@@ -65,3 +65,6 @@ class program028
 
           System.out.print("Enter Employee Name: ");
           String name = sobj.nextLine();
+
+          System.out.print("Enter Salary: ");
+          double salary = sobj.nextDouble();
