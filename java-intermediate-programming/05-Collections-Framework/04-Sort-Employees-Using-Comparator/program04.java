@@ -1,7 +1,7 @@
 /*
 ===============================================================================
 Program Name    : Sort Employees using Comparator
-Program Number  : 028
+Program Number  : 04
 Description     : This program demonstrates sorting employee objects
                   based on salary using the Comparator interface.
 
