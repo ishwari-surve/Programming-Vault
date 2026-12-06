@@ -53,3 +53,6 @@ class program028
         int size = sobj.nextInt();
 
          sobj.nextLine();
+
+      for(int i = 0; i < size; i++)
+        {
