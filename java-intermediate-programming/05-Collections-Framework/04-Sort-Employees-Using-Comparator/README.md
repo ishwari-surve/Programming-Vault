@@ -32,7 +32,7 @@ The Comparator interface is implemented to compare employee salaries.
 ```text
 04-Sort-Employees-Using-Comparator/
 │
-├── program028.java
+├── program04.java
 └── README.md
 ```
 
