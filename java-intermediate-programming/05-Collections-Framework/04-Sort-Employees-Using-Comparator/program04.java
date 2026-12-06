@@ -80,3 +80,12 @@ class program028
         {
             emp.Display();
         }
+
+        Collections.sort(alist, new SalaryComparator());
+
+        System.out.println("\n========== EMPLOYEES SORTED BY SALARY ==========");
+
+        for(Employee emp : alist)
+        {
+            emp.Display();
+        }
