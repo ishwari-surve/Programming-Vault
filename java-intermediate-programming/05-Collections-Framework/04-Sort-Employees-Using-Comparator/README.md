@@ -7,7 +7,7 @@ This Java program demonstrates sorting custom objects using the Comparator inter
 - Collections Framework
 - ArrayList
 - Comparator Interface
-- Custom Object Sorting
+- Custom Object Sorting 
 - Collections.sort()
 - compare() Method
 - Generics
