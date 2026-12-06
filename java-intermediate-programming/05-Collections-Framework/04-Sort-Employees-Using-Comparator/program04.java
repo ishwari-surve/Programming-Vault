@@ -62,3 +62,6 @@ class program028
           int id = sobj.nextInt();
 
           sobj.nextLine();
+
+          System.out.print("Enter Employee Name: ");
+          String name = sobj.nextLine();
