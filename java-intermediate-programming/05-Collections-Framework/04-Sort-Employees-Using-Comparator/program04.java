@@ -89,3 +89,7 @@ class program028
         {
             emp.Display();
         }
+
+        sobj.close();
+    }
+}
