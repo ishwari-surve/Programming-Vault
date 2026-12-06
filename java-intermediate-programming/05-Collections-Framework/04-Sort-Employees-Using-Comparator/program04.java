@@ -68,3 +68,8 @@ class program028
 
           System.out.print("Enter Salary: ");
           double salary = sobj.nextDouble();
+
+          sobj.nextLine();
+
+          alist.add(new Employee(id, name, salary));
+       }
