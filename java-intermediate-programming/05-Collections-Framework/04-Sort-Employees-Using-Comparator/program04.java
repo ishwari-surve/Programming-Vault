@@ -73,3 +73,10 @@ class program028
 
           alist.add(new Employee(id, name, salary));
        }
+
+       System.out.println("\n========== EMPLOYEE DETAILS ==========");
+
+        for(Employee emp : alist)
+        {
+            emp.Display();
+        }
