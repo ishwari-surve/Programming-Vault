@@ -40,7 +40,7 @@ The Comparator interface is implemented to compare employee salaries.
 
 Compile:
 ```bash
-javac program028.java
+javac program04.java
 ```
 
 Execute:
