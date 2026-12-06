@@ -42,3 +42,14 @@ class SalaryComparator implements Comparator<Employee>
     }
 }
 class program028
+{
+    public static void main(String A[])
+    {
+        Scanner sobj = new Scanner(System.in);
+
+        ArrayList<Employee> alist = new ArrayList<>();
+
+        System.out.print("Enter number of employees: ");
+        int size = sobj.nextInt();
+
+         sobj.nextLine();
