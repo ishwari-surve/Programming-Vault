@@ -57,3 +57,6 @@ class program028
       for(int i = 0; i < size; i++)
         {
           System.out.println("\nEnter Employee " + (i + 1) + " Details:");
+
+          System.out.print("Enter Employee ID: ");
+          int id = sobj.nextInt();
