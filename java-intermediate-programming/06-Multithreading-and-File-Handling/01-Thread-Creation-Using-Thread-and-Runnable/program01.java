@@ -42,3 +42,4 @@ class program029 {
      thread1.setName("Thread-Class");
 
      // Creating thread using Runnable interface
+     MyRunnable task = new MyRunnable();
