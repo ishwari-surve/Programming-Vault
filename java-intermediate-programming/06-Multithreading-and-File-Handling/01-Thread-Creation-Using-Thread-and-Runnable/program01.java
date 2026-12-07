@@ -24,3 +24,12 @@ class MyThread extends Thread {
 
 // Method 2: Creating a thread by implementing Runnable interface
 class MyRunnable implements Runnable {
+  public void run() {
+        for (int i = 1; i <= 5; i++) {
+            System.out.println(
+                Thread.currentThread().getName()
+                + " - Count: " + i
+            );
+        }
+    }
+}
