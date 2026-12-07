@@ -20,7 +20,7 @@ The programs cover commonly used collection classes and interfaces such as `Arra
 05-Collections-Framework/
 │
 ├── 01-ArrayList-Operations/
-│   ├── program025.java
+│   ├── program01.java
 │   └── README.md
 │
 ├── 02-HashMap-Student-Record-Management/
