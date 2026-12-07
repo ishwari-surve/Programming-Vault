@@ -43,3 +43,4 @@ class program029 {
 
      // Creating thread using Runnable interface
      MyRunnable task = new MyRunnable();
+     Thread thread2 = new Thread(task);
