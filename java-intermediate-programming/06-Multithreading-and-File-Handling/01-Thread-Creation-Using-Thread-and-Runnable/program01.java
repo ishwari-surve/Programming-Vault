@@ -39,3 +39,4 @@ class program029 {
 
      // Creating thread using Thread class
      MyThread thread1 = new MyThread();
+     thread1.setName("Thread-Class");
