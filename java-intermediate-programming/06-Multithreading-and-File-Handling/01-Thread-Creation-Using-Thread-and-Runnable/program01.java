@@ -1,3 +1,4 @@
+
 /*
 ===============================================================================
 Program Name    : Thread Creation Using Thread Class and Runnable Interface
@@ -45,3 +46,20 @@ class program029 {
      MyRunnable task = new MyRunnable();
      Thread thread2 = new Thread(task);
      thread2.setName("Runnable-Thread");
+
+     // Starting both threads
+        thread1.start();
+        thread2.start();
+
+        // Waiting for both threads to finish
+        try {
+            thread1.join();
+            thread2.join();
+        } catch (InterruptedException e) {
+            System.out.println("Thread execution interrupted.");
+            Thread.currentThread().interrupt();
+        }
+
+        System.out.println("Main thread completed.");
+    }
+}
