@@ -10,7 +10,7 @@ The programs cover commonly used collection classes and interfaces such as `Arra
 | Program No. | Program Name | Concepts Covered |
 |---|---|---|
 | 01 | ArrayList Operations | ArrayList, add, remove, search, iteration |
-| 026 | HashMap Student Record Management | HashMap, key-value pairs, CRUD operations |
+| 02 | HashMap Student Record Management | HashMap, key-value pairs, CRUD operations |
 | 027 | HashSet Duplicate Element Removal | HashSet, uniqueness, duplicate removal |
 | 028 | Sort Employees Using Comparator | Comparator interface, sorting, ArrayList |
 
