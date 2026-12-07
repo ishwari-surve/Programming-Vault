@@ -24,7 +24,7 @@ The programs cover commonly used collection classes and interfaces such as `Arra
 │   └── README.md
 │
 ├── 02-HashMap-Student-Record-Management/
-│   ├── program026.java
+│   ├── program02.java
 │   └── README.md
 │
 ├── 03-HashSet-Duplicate-Element-Removal/
