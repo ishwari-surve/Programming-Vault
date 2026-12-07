@@ -28,7 +28,7 @@ The programs cover commonly used collection classes and interfaces such as `Arra
 │   └── README.md
 │
 ├── 03-HashSet-Duplicate-Element-Removal/
-│   ├── program027.java
+│   ├── program03.java
 │   └── README.md
 │
 ├── 04-Sort-Employees-Using-Comparator/
