@@ -18,7 +18,7 @@ The programs cover commonly used collection classes and interfaces such as `Arra
 
 ```text
 05-Collections-Framework/
-│
+│ 
 ├── 01-ArrayList-Operations/
 │   ├── program01.java
 │   └── README.md
