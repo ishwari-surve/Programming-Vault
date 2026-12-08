@@ -41,3 +41,11 @@ class program02 {
       // Reading data from the file
       try (BufferedReader reader =
                  new BufferedReader(new FileReader(fileName))) {
+        String line;
+
+            System.out.println("\nFile Contents:");
+
+            while ((line = reader.readLine()) != null) {
+                System.out.println(line);
+            }
+
