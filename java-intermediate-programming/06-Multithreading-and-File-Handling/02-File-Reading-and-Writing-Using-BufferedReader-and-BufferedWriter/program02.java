@@ -26,4 +26,7 @@ class program02 {
                  new BufferedWriter(new FileWriter(fileName))) {
 
         writer.write("Java File Handling");
-            writer.newLine();
+        writer.newLine();
+        writer.write("Using BufferedReader and BufferedWriter");
+        writer.newLine();
+        writer.write("File operations in Java.");
