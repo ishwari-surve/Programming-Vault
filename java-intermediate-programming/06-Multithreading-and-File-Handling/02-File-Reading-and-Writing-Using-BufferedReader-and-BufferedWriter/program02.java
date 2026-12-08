@@ -24,3 +24,6 @@ class program02 {
       // Writing data into the file
       try (BufferedWriter writer =
                  new BufferedWriter(new FileWriter(fileName))) {
+
+        writer.write("Java File Handling");
+            writer.newLine();
