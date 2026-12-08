@@ -22,3 +22,5 @@ class program02 {
       String fileName = "program030.txt";
 
       // Writing data into the file
+      try (BufferedWriter writer =
+                 new BufferedWriter(new FileWriter(fileName))) {
