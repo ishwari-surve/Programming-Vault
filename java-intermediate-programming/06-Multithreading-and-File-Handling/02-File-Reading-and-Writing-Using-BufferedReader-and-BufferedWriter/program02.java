@@ -48,4 +48,9 @@ class program02 {
             while ((line = reader.readLine()) != null) {
                 System.out.println(line);
             }
+         } catch (IOException e) {
+            System.out.println("Error while reading file: " + e.getMessage());
+        }
+    }
+}
 
