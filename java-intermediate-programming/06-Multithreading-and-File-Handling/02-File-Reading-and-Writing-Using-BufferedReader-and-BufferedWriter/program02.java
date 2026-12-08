@@ -30,3 +30,10 @@ class program02 {
         writer.write("Using BufferedReader and BufferedWriter");
         writer.newLine();
         writer.write("File operations in Java.");
+
+
+       System.out.println("Data written successfully.");
+
+        } catch (IOException e) {
+            System.out.println("Error while writing file: " + e.getMessage());
+        }
