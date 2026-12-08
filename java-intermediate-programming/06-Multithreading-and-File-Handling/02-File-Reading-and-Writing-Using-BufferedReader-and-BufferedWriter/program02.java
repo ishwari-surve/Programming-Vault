@@ -18,3 +18,5 @@ import java.io.IOException;
 
 class program02 {
     public static void main(String[] args) {
+
+      String fileName = "program030.txt";
