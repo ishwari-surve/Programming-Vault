@@ -36,7 +36,7 @@ Both threads execute concurrently and display count values. The `join()` method 
 
 Compile the program:
 ```bash
-javac program029.java
+javac program01.java
 ```
 
 Run the program:
