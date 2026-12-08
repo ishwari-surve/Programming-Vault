@@ -39,3 +39,5 @@ class program02 {
         }
 
       // Reading data from the file
+      try (BufferedReader reader =
+                 new BufferedReader(new FileReader(fileName))) {
