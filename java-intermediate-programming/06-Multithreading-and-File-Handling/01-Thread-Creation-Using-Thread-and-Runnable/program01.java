@@ -34,7 +34,7 @@ class MyRunnable implements Runnable {
     }
 }
 
-class program029 {
+class program01 {
    public static void main(String[] args) {
 
      // Creating thread using Thread class
