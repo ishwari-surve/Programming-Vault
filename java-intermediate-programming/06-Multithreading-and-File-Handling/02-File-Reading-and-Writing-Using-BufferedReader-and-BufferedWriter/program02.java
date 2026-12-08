@@ -37,3 +37,5 @@ class program02 {
         } catch (IOException e) {
             System.out.println("Error while writing file: " + e.getMessage());
         }
+
+      // Reading data from the file
