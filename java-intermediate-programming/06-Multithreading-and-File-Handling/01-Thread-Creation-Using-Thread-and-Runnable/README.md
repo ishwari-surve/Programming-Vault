@@ -1,4 +1,4 @@
-# Program 029 – Thread Creation Using Thread Class and Runnable Interface
+# Program 01 – Thread Creation Using Thread Class and Runnable Interface
 
 ## Description
 This Java program demonstrates two approaches to creating and executing threads: extending the `Thread` class and implementing the `Runnable` interface.
