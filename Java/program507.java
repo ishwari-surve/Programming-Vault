@@ -21,3 +21,7 @@ class Program2
         System.out.println("Subtraction: " + subtraction.operation(20, 10));
 
         System.out.println("Multiplication: " + multiplication.operation(20, 10));
+
+        System.out.println("Division: " + division.operation(20, 10));
+    }
+}
