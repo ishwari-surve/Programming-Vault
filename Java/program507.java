@@ -13,3 +13,7 @@ class Program2
         Calculator subtraction = (a, b) -> a - b;
 
         Calculator multiplication = (a, b) -> a * b;
+
+        Calculator division = (a, b) -> a / b;
+
+        System.out.println("Addition: " + addition.operation(20, 10));
