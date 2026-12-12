@@ -17,3 +17,7 @@ class Program2
         Calculator division = (a, b) -> a / b;
 
         System.out.println("Addition: " + addition.operation(20, 10));
+
+        System.out.println("Subtraction: " + subtraction.operation(20, 10));
+
+        System.out.println("Multiplication: " + multiplication.operation(20, 10));
