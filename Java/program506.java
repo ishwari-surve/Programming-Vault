@@ -1,3 +1,4 @@
+
 class InvalidAgeException extends Exception
 {
     public InvalidAgeException(String message)
@@ -18,7 +19,7 @@ class Registration
     }
 }
 
-class Program1
+class Program506
 {
     public static void main(String args[])
     {
