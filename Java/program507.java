@@ -4,7 +4,7 @@ interface Calculator
     int operation(int a, int b);
 }
 
-class Program2
+class Program
 { 
     public static void main(String args[])
     {
