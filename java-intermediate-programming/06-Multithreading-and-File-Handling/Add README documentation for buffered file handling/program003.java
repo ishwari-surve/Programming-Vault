@@ -32,3 +32,15 @@ class program031 {
             System.out.println("Error creating source file: " + e.getMessage());
             return;
         }
+
+      // Copy data from source file to destination file
+        try (
+            FileInputStream reader = new FileInputStream(sourceFile);
+            FileOutputStream writer = new FileOutputStream(destinationFile)
+        ) {
+
+            int data;
+
+            while ((data = reader.read()) != -1) {
+                writer.write(data);
+            }
