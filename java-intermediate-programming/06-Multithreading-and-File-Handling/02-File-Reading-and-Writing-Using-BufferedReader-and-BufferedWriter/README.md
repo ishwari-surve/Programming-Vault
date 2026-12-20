@@ -1,4 +1,3 @@
-
 # Program 02 – File Reading and Writing Using BufferedReader and BufferedWriter
 
 ## Description
