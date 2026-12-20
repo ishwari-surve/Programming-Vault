@@ -18,7 +18,7 @@ It writes text into a file using `BufferedWriter` and reads the stored content l
 - Try-with-resources
 - Exception handling
 
-## Functionality
+## Functionality 
 1. Creates a text file named `program030.txt`.
 2. Writes multiple lines into the file.
 3. Reads the file content line by line.
