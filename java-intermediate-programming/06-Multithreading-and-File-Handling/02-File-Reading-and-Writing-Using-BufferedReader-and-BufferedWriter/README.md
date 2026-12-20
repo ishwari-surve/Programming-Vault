@@ -40,7 +40,7 @@ It writes text into a file using `BufferedWriter` and reads the stored content l
 **Compile the program:**
 
 ```bash
-javac program002.java
+javac program02.java
 ```
 
 **Run the program:**
