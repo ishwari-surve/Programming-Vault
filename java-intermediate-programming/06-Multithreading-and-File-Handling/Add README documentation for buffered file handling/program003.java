@@ -44,3 +44,12 @@ class program031 {
             while ((data = reader.read()) != -1) {
                 writer.write(data);
             }
+          System.out.println("File copied successfully.");
+            System.out.println("Source File      : " + sourceFile);
+            System.out.println("Destination File : " + destinationFile);
+
+        } catch (IOException e) {
+            System.out.println("Error copying file: " + e.getMessage());
+        }
+    }
+}
