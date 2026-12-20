@@ -16,3 +16,19 @@ import java.io.IOException;
 class program031 {
 
     public static void main(String[] args) {
+      String sourceFile = "source.txt";
+        String destinationFile = "destination.txt";
+
+        // Create a source file with sample content
+        try (FileOutputStream writer = new FileOutputStream(sourceFile)) {
+
+            String content = "Java File Handling\n"
+                    + "File copying using byte streams.\n"
+                    + "Learning FileInputStream and FileOutputStream.";
+
+            writer.write(content.getBytes());
+
+        } catch (IOException e) {
+            System.out.println("Error creating source file: " + e.getMessage());
+            return;
+        }
