@@ -31,7 +31,7 @@ It writes text into a file using `BufferedWriter` and reads the stored content l
 ```text
 02-File-Reading-and-Writing-Using-BufferedReader-and-BufferedWriter/
 │
-├── program002.java
+├── program02.java
 └── README.md
 ```
 
