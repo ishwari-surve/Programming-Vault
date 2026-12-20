@@ -13,7 +13,7 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 
-class program031 {
+class program003 {
 
     public static void main(String[] args) {
       String sourceFile = "source.txt";
