@@ -8,7 +8,7 @@ Both threads execute concurrently and display count values. The `join()` method 
 ## Concepts Used
 - Multithreading
 - Thread class
-- Runnable interface
+- Runnable interface 
 - `run()` method
 - `start()` method
 - `join()` method
