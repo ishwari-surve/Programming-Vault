@@ -46,10 +46,10 @@ javac program02.java
 **Run the program:**
 
 ```bash
-java program002
+java program02
 ```
 
-**Note:** The program creates `program002.txt` in the current working directory when executed.
+**Note:** The program creates `program02.txt` in the current working directory when executed.
 
 ## Author
 Ishwari Vijaykumar Surve
